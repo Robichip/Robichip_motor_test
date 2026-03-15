@@ -1,0 +1,10 @@
+C:/workspaceformotor/stm32motorbench/inittest/Src/main.c:116:6:TIM1_UVW_SelfTest_Task_SDK	6
+C:/workspaceformotor/stm32motorbench/inittest/Src/main.c:152:6:Vdc_check_fun_SDK	3
+C:/workspaceformotor/stm32motorbench/inittest/Src/main.c:179:6:TSNS_Check_SDK	3
+C:/workspaceformotor/stm32motorbench/inittest/Src/main.c:201:6:Isns_Check_SDK	5
+C:/workspaceformotor/stm32motorbench/inittest/Src/main.c:251:6:GaN_Safe_AutoStart_Task	10
+C:/workspaceformotor/stm32motorbench/inittest/Src/main.c:319:6:UART3_Print	1
+C:/workspaceformotor/stm32motorbench/inittest/Src/main.c:324:6:Debug_Print_Task	2
+C:/workspaceformotor/stm32motorbench/inittest/Src/main.c:427:6:SystemClock_Config	3
+C:/workspaceformotor/stm32motorbench/inittest/Src/main.c:366:5:main	25
+C:/workspaceformotor/stm32motorbench/inittest/Src/main.c:885:6:Error_Handler	1
